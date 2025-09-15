@@ -1,0 +1,7 @@
+Week 1: Agents and basic prompting
+Week 2: Tool calling and functions
+Week 3: RAG fundamentals
+Week 4: Building a tiny agent project
+Week 5: Evaluation and iteration
+Week 6: Taking over the world
+Week 7: Happy hour and celebrations
